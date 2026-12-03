@@ -1,0 +1,13 @@
+{
+  "name": "brainforge",
+  "owner": {
+    "name": "niraj"
+  },
+  "plugins": [
+    {
+      "name": "brainforge",
+      "source": "./",
+      "description": "Step stacks for Claude mastery, project development and research. Auto-used whenever a request matches."
+    }
+  ]
+}
